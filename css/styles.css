@@ -683,4 +683,49 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.35rem); margin: 0 0 0.5rem; }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 1rem 4%; border-top: 1px solid var(--border); }
   .perks-grid { grid-template-columns: 1fr; }
+}@media (max-width: 600px) {
+  header,
+  .navbar,
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .brand,
+  .logo,
+  .brand-name {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    font-size: 0.95rem;
+    line-height: 1.15;
+  }
+
+  /* Keep "Mrs Dora's" and "Asana" from splitting awkwardly across too many lines */
+  .brand-title,
+  .brand-text {
+    white-space: nowrap;
+  }
+
+  .hamburger,
+  .menu-toggle,
+  .nav-toggle {
+    flex-shrink: 0;
+    padding: 6px 8px;
+  }
+
+  .my-order,
+  .order-btn,
+  .btn-order {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
 }
