@@ -1,0 +1,84 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Packages — Mrs Dora's Special Asana</title>
+  <meta name="description" content="Filter and book Mrs Dora's Special Asana event packages by occasion or size.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="kente-strip"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">D</span>
+        Mrs Dora's <span>Asana</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">All Packages</a>
+        <a href="index.html#about">About Us</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open booking list">
+        MyOrder<span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Catering &amp; Bulk Menu</span>
+        <h1>Event & Celebration Menu</h1>
+        <p class="lead">Filter by celebration type, search by size, or sort by price to build your event order.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="chips" id="filters"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search" placeholder="Search litres, bottles, weddings..." aria-label="Search packages">
+            <select id="sort" aria-label="Sort packages">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-count" id="result-count"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong class="footer-brand">Ghnaian Ntural Refreshment Juice(Asana)</strong>
+      <span>&copy; <span id="year"></span> Mrs Dora's Special Asana &bull; Accra, Ghana</span>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Booking list">
+    <div class="cart-head">
+      <h2>Event Booking List</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close booking list">&times;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Estimated Total</span><strong id="cart-total">&#8373;0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Confirm Event Booking</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mrs Dora's Special Asana — Authentic Ghanaian Corn Drink for Events</title>
+  <meta name="description" content="Freshly brewed, caramelized Ghanaian asaana packages in bottles, 5-gallon jerrycans, and 25L party dispensers.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="kente-strip"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">D</span>
+        Mrs Dora's <span>Asana</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">All Packages</a>
+        <a href="#about">About Us</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open booking list">
+        MyOrder <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Akropong-Akuapem &bull; Freshly Brewed for Celebrations</span>
+          <h1>Rich, Ice-cold Ghanaian Natural Refreshment Juice(Asana) made for your big day.</h1>
+          <p class="lead">Slow-fermented corn, golden caramelized sugar, and warm aromatic spices—delivered chilled in glass bottles, 5-gallon jerrycans, and 25L event dispensers.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Order for Your Event</a>
+            <a href="#about" class="btn btn-outline">The Process</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>100%</strong><span>Natural Corn & Spices</span></div>
+            <div><strong>5L–75L</strong><span>Flexible Event Sizes</span></div>
+            <div><strong>Chilled</strong><span>Same-Day Event Delivery</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/full-range.jpg" alt="Mrs Dora's Special Asana full bottle and gallon lineup">
+          <div class="hero-tag">
+            <span>Weddings &bull; Outdoorings &bull; Birthdays</span>
+            <strong>From &#8373;10</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container">
+        <div class="perks-grid">
+          <div class="perk-item">
+            <div class="perk-icon">01</div>
+            <div>
+              <strong>Taste & Heritage</strong>
+              <span>Steeped from selected Ghanaian corn and golden caramilized sugar for a rich,smooth finish</span>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon">02</div>
+            <div>
+              <strong>Packaging & Freshness</strong>
+              <span>Chilled & Sealed Fresh<br>Packed in sanitized glass bottles,gallon jerrycans and 25L event dispensers </br></span>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon">03</div>
+            <div>
+              <strong>Delivery & Reliability</strong>
+              <span>Straight to your Venue<br>Punctual morning or afternoon delivery across before Guest Arrives</br></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Most Booked Packages</h2>
+            <p class="section-sub">Crowd-favourite sizes ready for receptions, parties, and family gatherings.</p>
+          </div>
+          <a href="shop.html" class="text-link">Explore Full Price List &rarr;</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Book by Occasion</h2>
+            <p class="section-sub">Jump straight to packages tailored for your celebration.</p>
+          </div>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container craft-grid">
+        <div class="craft-image">
+          <img src="images/party-jugs-5gal.jpg" alt="Mrs Dora's Special Asana 5-gallon party jugs with iced glass">
+        </div>
+        <div>
+          <span class="eyebrow" style="color: var(--amber); background: #fdf2e3;">Traditional Heritage</span>
+          <h2>Crafted with patience, served ice-cold.</h2>
+          <p class="section-sub">Every batch of Mrs Dora's Special Asana starts with carefully selected Ghanaian corn steeped to bring out a smooth, refreshing tang, blended with deeply caramelized sugar and gentle ginger notes.</p>
+          <div class="craft-steps">
+            <div class="craft-step"><strong>1. Steeped &amp; Fermented:</strong> Natural fermentation gives our asaana its signature body and crisp finish.</div>
+            <div class="craft-step"><strong>2. Golden Caramelization:</strong> Slow-cooked sugar creates that deep mahogany glow without artificial colours.</div>
+            <div class="craft-step"><strong>3. Chilled &amp; Sealed:</strong> Bottled or kegged cold so you can pour straight over ice when guests arrive.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong class="footer-brand">Ghnaian Ntural Refreshment Juice(Asana)</strong>
+      <span>&copy;<span id="year"></span>  Mrs Dora's Special Asana &bull;Akropong-Akuapem, Ghana</span>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Booking list">
+    <div class="cart-head">
+      <h2>Event Booking List</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close booking list">&times;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Estimated Total</span><strong id="cart-total">&#8373;0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Confirm Event Booking</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
